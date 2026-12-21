@@ -1,0 +1,9 @@
+# ZeroWaste IT
+
+> Read-only Microsoft 365 license and Shadow IT spend auditing.
+
+- [Product overview](https://zerowaste.profitharborai.com/)
+- [Audit guide](https://zerowaste.profitharborai.com/guide.html)
+- [FAQ](https://zerowaste.profitharborai.com/faq.html)
+
+Contact: support@profitharborai.com
